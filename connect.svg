@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 162" width="900" height="162" role="img" aria-label="Connect with Tejeswar Verma">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b18"/>
+      <stop offset="50%" stop-color="#11152c"/>
+      <stop offset="100%" stop-color="#070b18"/>
+    </linearGradient>
+    <linearGradient id="fGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <radialGradient id="fGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      @keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
+      .dot { animation: blink 2s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="896" height="158" rx="16" fill="url(#fBg)" stroke="url(#fGrad)" stroke-width="1.3" stroke-opacity="0.8"/>
+  <ellipse cx="450" cy="81" rx="340" ry="90" fill="url(#fGlow)"/>
+  <rect x="330" y="22" width="240" height="22" rx="11" fill="#052e2b" stroke="#10b981" stroke-opacity="0.55" stroke-width="0.9"/>
+  <circle class="dot" cx="352" cy="33" r="3.4" fill="#34d399"/>
+  <text x="456" y="36.5" text-anchor="middle" fill="#6ee7b7" font-size="9.0" font-weight="700" class="mono">LET&apos;S CONNECT &amp; COLLABORATE</text>
+
+  <text x="450" y="84" text-anchor="middle" fill="url(#fGrad)" font-size="29" font-weight="800" class="sans">Let&apos;s Build Resilient Cloud Platforms</text>
+  <text x="450" y="112" text-anchor="middle" fill="#cbd5e1" font-size="12.2" class="sans">Open to Senior Cloud, DevOps, AKS &amp; Platform Engineering roles · Noida, India</text>
+  <text x="450" y="138" text-anchor="middle" fill="#64748b" font-size="9.2" class="mono">Azure  ·  Kubernetes / AKS  ·  Terraform IaC  ·  DevSecOps  ·  SRE Observability</text>
+</svg>

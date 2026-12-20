@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 208" width="900" height="208" role="img" aria-label="Project 01: Enterprise Azure Landing Zone">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#070a14"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="15%" cy="10%" r="60%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="896" height="204" rx="16" fill="url(#bg)" stroke="#1e293b" stroke-width="1.3"/>
+  <rect x="2" y="2" width="896" height="204" rx="16" fill="url(#glow)"/>
+  <rect x="2" y="2" width="896" height="2.8" rx="1.4" fill="#22d3ee" opacity="0.7"/>
+
+  <!-- Left column -->
+  <rect x="28" y="22" width="82" height="20" rx="10" fill="#22d3ee" fill-opacity="0.14" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="0.9"/>
+  <text x="69" y="35.3" text-anchor="middle" fill="#22d3ee" font-size="8.6" font-weight="800" class="mono">PROJECT 01</text>
+  <text x="122" y="35.3" fill="#64748b" font-size="8.8" class="mono">tejeswarverma · resume highlight</text>
+
+  <text x="28" y="76" fill="#f8fafc" font-size="21" font-weight="800" class="sans">Enterprise Azure Landing Zone</text>
+  <text x="28" y="104" fill="#94a3b8" font-size="10.4" class="sans">Designed and deployed an Azure Landing Zone aligned with Microsoft</text>
+  <text x="28" y="120" fill="#94a3b8" font-size="10.4" class="sans">best practices using reusable Terraform modules, Hub-and-Spoke</text>
+  <text x="28" y="136" fill="#94a3b8" font-size="10.4" class="sans">networking, Azure DevOps pipelines, RBAC and Grafana observability.</text>
+  <rect x="28" y="164" width="48" height="22" rx="11" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.42" stroke-width="0.9"/><text x="52.0" y="178.3" text-anchor="middle" fill="#e2e8f0" font-size="8.0" font-weight="600" class="mono">Azure</text>
+  <rect x="82" y="164" width="68" height="22" rx="11" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.42" stroke-width="0.9"/><text x="116.0" y="178.3" text-anchor="middle" fill="#e2e8f0" font-size="8.0" font-weight="600" class="mono">Terraform</text>
+  <rect x="156" y="164" width="68" height="22" rx="11" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.42" stroke-width="0.9"/><text x="190.0" y="178.3" text-anchor="middle" fill="#e2e8f0" font-size="8.0" font-weight="600" class="mono">Hub-Spoke</text>
+  <rect x="230" y="164" width="48" height="22" rx="11" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.42" stroke-width="0.9"/><text x="254.0" y="178.3" text-anchor="middle" fill="#e2e8f0" font-size="8.0" font-weight="600" class="mono">AKS</text>
+  <rect x="284" y="164" width="56" height="22" rx="11" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.42" stroke-width="0.9"/><text x="312.0" y="178.3" text-anchor="middle" fill="#e2e8f0" font-size="8.0" font-weight="600" class="mono">Grafana</text>
+
+  <!-- Right column architecture diagram panel -->
+  <rect x="468" y="18" width="410" height="172" rx="12" fill="#060a14" stroke="#1e293b" stroke-width="1.1"/>
+  <text x="484" y="36" fill="#22d3ee" font-size="8" font-weight="700" letter-spacing="0.8" class="mono">HUB-AND-SPOKE · LANDING ZONE TOPOLOGY</text>
+  <line x1="484" y1="43" x2="862" y2="43" stroke="#1e293b" stroke-width="0.8"/>
+  
+  <!-- Governance top bar -->
+  <rect x="488" y="54" width="370" height="28" rx="7" fill="#0f2942" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="673" y="71.5" text-anchor="middle" fill="#e0f2fe" font-size="8.8" font-weight="700" class="mono">Mgmt Groups · Azure Policy · Entra ID · RBAC</text>
+
+  <!-- Connector lines -->
+  <line x1="578" y1="82" x2="578" y2="96" stroke="#22d3ee" stroke-width="1.2"/>
+  <line x1="768" y1="82" x2="768" y2="96" stroke="#a855f7" stroke-width="1.2"/>
+  <line x1="664" y1="126" x2="682" y2="126" stroke="#34d399" stroke-width="1.6" stroke-dasharray="3 2"/>
+
+  <!-- Hub VNet -->
+  <rect x="488" y="96" width="176" height="54" rx="8" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.6" stroke-width="1"/>
+  <text x="576" y="113" text-anchor="middle" fill="#67e8f9" font-size="8.8" font-weight="700" class="mono">HUB VNET (10.0.0.0/16)</text>
+  <rect x="498" y="121" width="74" height="20" rx="5" fill="#083344"/>
+  <text x="535" y="134" text-anchor="middle" fill="#f1f5f9" font-size="7.8" class="sans">Azure Firewall</text>
+  <rect x="580" y="121" width="74" height="20" rx="5" fill="#083344"/>
+  <text x="617" y="134" text-anchor="middle" fill="#f1f5f9" font-size="7.8" class="sans">NAT Gateway</text>
+
+  <!-- Spoke VNet -->
+  <rect x="682" y="96" width="176" height="54" rx="8" fill="#0f172a" stroke="#a855f7" stroke-opacity="0.6" stroke-width="1"/>
+  <text x="770" y="113" text-anchor="middle" fill="#d8b4fe" font-size="8.8" font-weight="700" class="mono">SPOKE VNET (10.1.0.0/16)</text>
+  <rect x="692" y="121" width="74" height="20" rx="5" fill="#2e1065"/>
+  <text x="729" y="134" text-anchor="middle" fill="#f1f5f9" font-size="7.8" class="sans">AppGW · LB</text>
+  <rect x="774" y="121" width="74" height="20" rx="5" fill="#2e1065"/>
+  <text x="811" y="134" text-anchor="middle" fill="#f1f5f9" font-size="7.8" class="sans">AKS Cluster</text>
+
+  <!-- Bottom monitoring bar -->
+  <rect x="488" y="158" width="370" height="22" rx="6" fill="#052e2b" stroke="#10b981" stroke-opacity="0.45" stroke-width="0.9"/>
+  <text x="673" y="172.5" text-anchor="middle" fill="#6ee7b7" font-size="8.1" font-weight="700" class="mono">Azure DevOps CI/CD  ·  Azure Monitor &amp; Grafana  ·  Private Link</text>
+</svg>
