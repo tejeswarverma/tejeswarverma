@@ -4,6 +4,11 @@ on:
   schedule:
     # Runs daily at 00:00 UTC (05:30 AM IST)
     - cron: "0 0 * * *"
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/profile-3d.yml"
   workflow_dispatch:
 
 permissions:
@@ -18,7 +23,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Generate 3D contribution graph SVGs
-        uses: yoshi389111/github-profile-3d-contrib@0.8.1
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
