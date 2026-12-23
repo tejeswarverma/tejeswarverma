@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 208" width="900" height="208" role="img" aria-label="Project 05: Azure Governance, Security &amp; DR">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b1120"/>
-      <stop offset="100%" stop-color="#070a14"/>
+      <stop offset="0%" stop-color="#091526"/>
+      <stop offset="100%" stop-color="#060e1c"/>
     </linearGradient>
     <radialGradient id="glow" cx="15%" cy="10%" r="60%">
-      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0"/>
     </radialGradient>
     <style>
       .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
@@ -14,52 +14,52 @@
     </style>
   </defs>
 
-  <rect x="2" y="2" width="896" height="204" rx="16" fill="url(#bg)" stroke="#1e293b" stroke-width="1.3"/>
+  <rect x="2" y="2" width="896" height="204" rx="16" fill="url(#bg)" stroke="#1c3352" stroke-width="1.3"/>
   <rect x="2" y="2" width="896" height="204" rx="16" fill="url(#glow)"/>
-  <rect x="2" y="2" width="896" height="2.8" rx="1.4" fill="#fbbf24" opacity="0.7"/>
+  <rect x="2" y="2" width="896" height="2.8" rx="1.4" fill="#7dd3fc" opacity="0.7"/>
 
   <!-- Left column -->
-  <rect x="28" y="22" width="82" height="20" rx="10" fill="#fbbf24" fill-opacity="0.14" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="0.9"/>
-  <text x="69" y="35.3" text-anchor="middle" fill="#fbbf24" font-size="8.6" font-weight="800" class="mono">PROJECT 05</text>
-  <text x="122" y="35.3" fill="#64748b" font-size="8.8" class="mono">architecture showcase · governance &amp; dr</text>
+  <rect x="28" y="22" width="82" height="20" rx="10" fill="#7dd3fc" fill-opacity="0.14" stroke="#7dd3fc" stroke-opacity="0.55" stroke-width="0.9"/>
+  <text x="69" y="35.3" text-anchor="middle" fill="#7dd3fc" font-size="8.6" font-weight="800" class="mono">PROJECT 05</text>
+  <text x="122" y="35.3" fill="#7791b0" font-size="8.8" class="mono">architecture showcase · governance &amp; dr</text>
 
   <text x="28" y="76" fill="#f8fafc" font-size="21" font-weight="800" class="sans">Azure Governance, Security &amp; DR</text>
   <text x="28" y="104" fill="#94a3b8" font-size="10.4" class="sans">Enterprise governance guardrails combining Azure Policy, Entra ID,</text>
   <text x="28" y="120" fill="#94a3b8" font-size="10.4" class="sans">PIM just-in-time access, Defender for Cloud, Microsoft Sentinel,</text>
   <text x="28" y="136" fill="#94a3b8" font-size="10.4" class="sans">automated Azure Backup and Site Recovery for business continuity.</text>
-  <rect x="28" y="164" width="84" height="22" rx="11" fill="#0f172a" stroke="#fbbf24" stroke-opacity="0.42" stroke-width="0.9"/><text x="70.0" y="178.3" text-anchor="middle" fill="#e2e8f0" font-size="8.0" font-weight="600" class="mono">Azure Policy</text>
-  <rect x="118" y="164" width="48" height="22" rx="11" fill="#0f172a" stroke="#fbbf24" stroke-opacity="0.42" stroke-width="0.9"/><text x="142.0" y="178.3" text-anchor="middle" fill="#e2e8f0" font-size="8.0" font-weight="600" class="mono">PIM</text>
-  <rect x="172" y="164" width="62" height="22" rx="11" fill="#0f172a" stroke="#fbbf24" stroke-opacity="0.42" stroke-width="0.9"/><text x="203.0" y="178.3" text-anchor="middle" fill="#e2e8f0" font-size="8.0" font-weight="600" class="mono">Defender</text>
-  <rect x="240" y="164" width="62" height="22" rx="11" fill="#0f172a" stroke="#fbbf24" stroke-opacity="0.42" stroke-width="0.9"/><text x="271.0" y="178.3" text-anchor="middle" fill="#e2e8f0" font-size="8.0" font-weight="600" class="mono">Sentinel</text>
-  <rect x="308" y="164" width="90" height="22" rx="11" fill="#0f172a" stroke="#fbbf24" stroke-opacity="0.42" stroke-width="0.9"/><text x="353.0" y="178.3" text-anchor="middle" fill="#e2e8f0" font-size="8.0" font-weight="600" class="mono">Site Recovery</text>
+  <rect x="28" y="164" width="84" height="22" rx="11" fill="#0d1b30" stroke="#7dd3fc" stroke-opacity="0.42" stroke-width="0.9"/><text x="70.0" y="178.3" text-anchor="middle" fill="#e2e8f0" font-size="8.0" font-weight="600" class="mono">Azure Policy</text>
+  <rect x="118" y="164" width="48" height="22" rx="11" fill="#0d1b30" stroke="#7dd3fc" stroke-opacity="0.42" stroke-width="0.9"/><text x="142.0" y="178.3" text-anchor="middle" fill="#e2e8f0" font-size="8.0" font-weight="600" class="mono">PIM</text>
+  <rect x="172" y="164" width="62" height="22" rx="11" fill="#0d1b30" stroke="#7dd3fc" stroke-opacity="0.42" stroke-width="0.9"/><text x="203.0" y="178.3" text-anchor="middle" fill="#e2e8f0" font-size="8.0" font-weight="600" class="mono">Defender</text>
+  <rect x="240" y="164" width="62" height="22" rx="11" fill="#0d1b30" stroke="#7dd3fc" stroke-opacity="0.42" stroke-width="0.9"/><text x="271.0" y="178.3" text-anchor="middle" fill="#e2e8f0" font-size="8.0" font-weight="600" class="mono">Sentinel</text>
+  <rect x="308" y="164" width="90" height="22" rx="11" fill="#0d1b30" stroke="#7dd3fc" stroke-opacity="0.42" stroke-width="0.9"/><text x="353.0" y="178.3" text-anchor="middle" fill="#e2e8f0" font-size="8.0" font-weight="600" class="mono">Site Recovery</text>
 
   <!-- Right column architecture diagram panel -->
-  <rect x="468" y="18" width="410" height="172" rx="12" fill="#060a14" stroke="#1e293b" stroke-width="1.1"/>
-  <text x="484" y="36" fill="#fbbf24" font-size="8" font-weight="700" letter-spacing="0.8" class="mono">SECURITY POSTURE · BACKUP &amp; DR CONTINUITY</text>
-  <line x1="484" y1="43" x2="862" y2="43" stroke="#1e293b" stroke-width="0.8"/>
+  <rect x="468" y="18" width="410" height="172" rx="12" fill="#050d1a" stroke="#1c3352" stroke-width="1.1"/>
+  <text x="484" y="36" fill="#7dd3fc" font-size="8" font-weight="700" letter-spacing="0.8" class="mono">SECURITY POSTURE · BACKUP &amp; DR CONTINUITY</text>
+  <line x1="484" y1="43" x2="862" y2="43" stroke="#1c3352" stroke-width="0.8"/>
   
   <!-- 3 layered blocks -->
-  <rect x="488" y="58" width="178" height="44" rx="8" fill="#0f172a" stroke="#fbbf24" stroke-opacity="0.6" stroke-width="1"/>
-  <text x="577" y="76" text-anchor="middle" fill="#fbbf24" font-size="8.2" font-weight="800" class="mono">IDENTITY &amp; POLICY</text>
+  <rect x="488" y="58" width="178" height="44" rx="8" fill="#0d1b30" stroke="#7dd3fc" stroke-opacity="0.6" stroke-width="1"/>
+  <text x="577" y="76" text-anchor="middle" fill="#7dd3fc" font-size="8.2" font-weight="800" class="mono">IDENTITY &amp; POLICY</text>
   <text x="577" y="91" text-anchor="middle" fill="#cbd5e1" font-size="7.6" class="sans">Entra ID · PIM · Tagging</text>
 
-  <rect x="680" y="58" width="178" height="44" rx="8" fill="#0f172a" stroke="#ec4899" stroke-opacity="0.6" stroke-width="1"/>
-  <text x="769" y="76" text-anchor="middle" fill="#f472b6" font-size="8.2" font-weight="800" class="mono">THREAT DEFENSE</text>
+  <rect x="680" y="58" width="178" height="44" rx="8" fill="#0d1b30" stroke="#2b88d8" stroke-opacity="0.6" stroke-width="1"/>
+  <text x="769" y="76" text-anchor="middle" fill="#60a5fa" font-size="8.2" font-weight="800" class="mono">THREAT DEFENSE</text>
   <text x="769" y="91" text-anchor="middle" fill="#cbd5e1" font-size="7.6" class="sans">Defender · Sentinel SIEM</text>
 
   <line x1="577" y1="102" x2="577" y2="112" stroke="#38bdf8" stroke-width="1.2"/>
-  <line x1="769" y1="102" x2="769" y2="112" stroke="#34d399" stroke-width="1.2"/>
+  <line x1="769" y1="102" x2="769" y2="112" stroke="#2dd4bf" stroke-width="1.2"/>
 
-  <rect x="488" y="112" width="178" height="40" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1"/>
+  <rect x="488" y="112" width="178" height="40" rx="8" fill="#0d1b30" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1"/>
   <text x="577" y="129" text-anchor="middle" fill="#38bdf8" font-size="8.2" font-weight="800" class="mono">PRIMARY REGION</text>
   <text x="577" y="142" text-anchor="middle" fill="#94a3b8" font-size="7.4" class="sans">Azure Backup · Vault</text>
 
-  <line x1="666" y1="132" x2="680" y2="132" stroke="#34d399" stroke-width="1.6" stroke-dasharray="3 2"/>
+  <line x1="666" y1="132" x2="680" y2="132" stroke="#2dd4bf" stroke-width="1.6" stroke-dasharray="3 2"/>
 
-  <rect x="680" y="112" width="178" height="40" rx="8" fill="#052e2b" stroke="#34d399" stroke-opacity="0.6" stroke-width="1"/>
-  <text x="769" y="129" text-anchor="middle" fill="#6ee7b7" font-size="8.2" font-weight="800" class="mono">DR SECONDARY REGION</text>
+  <rect x="680" y="112" width="178" height="40" rx="8" fill="#062c38" stroke="#2dd4bf" stroke-opacity="0.6" stroke-width="1"/>
+  <text x="769" y="129" text-anchor="middle" fill="#5eead4" font-size="8.2" font-weight="800" class="mono">DR SECONDARY REGION</text>
   <text x="769" y="142" text-anchor="middle" fill="#94a3b8" font-size="7.4" class="sans">Site Recovery Failover</text>
 
-  <rect x="488" y="160" width="370" height="20" rx="6" fill="#0f172a" stroke="#fbbf24" stroke-opacity="0.4" stroke-width="0.8"/>
-  <text x="673" y="173.5" text-anchor="middle" fill="#fde68a" font-size="7.9" font-weight="700" class="mono">Drift Remediation · Least Privilege · High Availability</text>
+  <rect x="488" y="160" width="370" height="20" rx="6" fill="#0d1b30" stroke="#7dd3fc" stroke-opacity="0.4" stroke-width="0.8"/>
+  <text x="673" y="173.5" text-anchor="middle" fill="#bae6fd" font-size="7.9" font-weight="700" class="mono">Drift Remediation · Least Privilege · High Availability</text>
 </svg>

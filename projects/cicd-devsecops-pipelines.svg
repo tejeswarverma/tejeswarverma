@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 208" width="900" height="208" role="img" aria-label="Project 03: Enterprise CI/CD &amp; DevSecOps">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b1120"/>
-      <stop offset="100%" stop-color="#070a14"/>
+      <stop offset="0%" stop-color="#091526"/>
+      <stop offset="100%" stop-color="#060e1c"/>
     </linearGradient>
     <radialGradient id="glow" cx="15%" cy="10%" r="60%">
-      <stop offset="0%" stop-color="#34d399" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
     </radialGradient>
     <style>
       .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
@@ -14,61 +14,61 @@
     </style>
   </defs>
 
-  <rect x="2" y="2" width="896" height="204" rx="16" fill="url(#bg)" stroke="#1e293b" stroke-width="1.3"/>
+  <rect x="2" y="2" width="896" height="204" rx="16" fill="url(#bg)" stroke="#1c3352" stroke-width="1.3"/>
   <rect x="2" y="2" width="896" height="204" rx="16" fill="url(#glow)"/>
-  <rect x="2" y="2" width="896" height="2.8" rx="1.4" fill="#34d399" opacity="0.7"/>
+  <rect x="2" y="2" width="896" height="2.8" rx="1.4" fill="#2dd4bf" opacity="0.7"/>
 
   <!-- Left column -->
-  <rect x="28" y="22" width="82" height="20" rx="10" fill="#34d399" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.55" stroke-width="0.9"/>
-  <text x="69" y="35.3" text-anchor="middle" fill="#34d399" font-size="8.6" font-weight="800" class="mono">PROJECT 03</text>
-  <text x="122" y="35.3" fill="#64748b" font-size="8.8" class="mono">architecture showcase · automation</text>
+  <rect x="28" y="22" width="82" height="20" rx="10" fill="#2dd4bf" fill-opacity="0.14" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="0.9"/>
+  <text x="69" y="35.3" text-anchor="middle" fill="#2dd4bf" font-size="8.6" font-weight="800" class="mono">PROJECT 03</text>
+  <text x="122" y="35.3" fill="#7791b0" font-size="8.8" class="mono">architecture showcase · automation</text>
 
   <text x="28" y="76" fill="#f8fafc" font-size="21" font-weight="800" class="sans">Enterprise CI/CD &amp; DevSecOps</text>
   <text x="28" y="104" fill="#94a3b8" font-size="10.4" class="sans">Automated Azure DevOps YAML and GitHub Actions pipelines with</text>
   <text x="28" y="120" fill="#94a3b8" font-size="10.4" class="sans">reusable templates, TFLint/TFSEC security scans, SonarQube quality</text>
   <text x="28" y="136" fill="#94a3b8" font-size="10.4" class="sans">gates, service connections and approval-controlled deployments.</text>
-  <rect x="28" y="164" width="84" height="22" rx="11" fill="#0f172a" stroke="#34d399" stroke-opacity="0.42" stroke-width="0.9"/><text x="70.0" y="178.3" text-anchor="middle" fill="#e2e8f0" font-size="8.0" font-weight="600" class="mono">Azure DevOps</text>
-  <rect x="118" y="164" width="95" height="22" rx="11" fill="#0f172a" stroke="#34d399" stroke-opacity="0.42" stroke-width="0.9"/><text x="165.5" y="178.3" text-anchor="middle" fill="#e2e8f0" font-size="8.0" font-weight="600" class="mono">GitHub Actions</text>
-  <rect x="219" y="164" width="51" height="22" rx="11" fill="#0f172a" stroke="#34d399" stroke-opacity="0.42" stroke-width="0.9"/><text x="244.5" y="178.3" text-anchor="middle" fill="#e2e8f0" font-size="8.0" font-weight="600" class="mono">TFLint</text>
-  <rect x="276" y="164" width="48" height="22" rx="11" fill="#0f172a" stroke="#34d399" stroke-opacity="0.42" stroke-width="0.9"/><text x="300.0" y="178.3" text-anchor="middle" fill="#e2e8f0" font-size="8.0" font-weight="600" class="mono">TFSEC</text>
-  <rect x="330" y="164" width="68" height="22" rx="11" fill="#0f172a" stroke="#34d399" stroke-opacity="0.42" stroke-width="0.9"/><text x="364.0" y="178.3" text-anchor="middle" fill="#e2e8f0" font-size="8.0" font-weight="600" class="mono">SonarQube</text>
+  <rect x="28" y="164" width="84" height="22" rx="11" fill="#0d1b30" stroke="#2dd4bf" stroke-opacity="0.42" stroke-width="0.9"/><text x="70.0" y="178.3" text-anchor="middle" fill="#e2e8f0" font-size="8.0" font-weight="600" class="mono">Azure DevOps</text>
+  <rect x="118" y="164" width="95" height="22" rx="11" fill="#0d1b30" stroke="#2dd4bf" stroke-opacity="0.42" stroke-width="0.9"/><text x="165.5" y="178.3" text-anchor="middle" fill="#e2e8f0" font-size="8.0" font-weight="600" class="mono">GitHub Actions</text>
+  <rect x="219" y="164" width="51" height="22" rx="11" fill="#0d1b30" stroke="#2dd4bf" stroke-opacity="0.42" stroke-width="0.9"/><text x="244.5" y="178.3" text-anchor="middle" fill="#e2e8f0" font-size="8.0" font-weight="600" class="mono">TFLint</text>
+  <rect x="276" y="164" width="48" height="22" rx="11" fill="#0d1b30" stroke="#2dd4bf" stroke-opacity="0.42" stroke-width="0.9"/><text x="300.0" y="178.3" text-anchor="middle" fill="#e2e8f0" font-size="8.0" font-weight="600" class="mono">TFSEC</text>
+  <rect x="330" y="164" width="68" height="22" rx="11" fill="#0d1b30" stroke="#2dd4bf" stroke-opacity="0.42" stroke-width="0.9"/><text x="364.0" y="178.3" text-anchor="middle" fill="#e2e8f0" font-size="8.0" font-weight="600" class="mono">SonarQube</text>
 
   <!-- Right column architecture diagram panel -->
-  <rect x="468" y="18" width="410" height="172" rx="12" fill="#060a14" stroke="#1e293b" stroke-width="1.1"/>
-  <text x="484" y="36" fill="#34d399" font-size="8" font-weight="700" letter-spacing="0.8" class="mono">DEVSECOPS · AUTOMATED PIPELINE STAGES</text>
-  <line x1="484" y1="43" x2="862" y2="43" stroke="#1e293b" stroke-width="0.8"/>
+  <rect x="468" y="18" width="410" height="172" rx="12" fill="#050d1a" stroke="#1c3352" stroke-width="1.1"/>
+  <text x="484" y="36" fill="#2dd4bf" font-size="8" font-weight="700" letter-spacing="0.8" class="mono">DEVSECOPS · AUTOMATED PIPELINE STAGES</text>
+  <line x1="484" y1="43" x2="862" y2="43" stroke="#1c3352" stroke-width="0.8"/>
   
   <!-- 4 pipeline stage boxes -->
-  <rect x="488" y="64" width="84" height="86" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1"/>
+  <rect x="488" y="64" width="84" height="86" rx="8" fill="#0d1b30" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1"/>
   <text x="530" y="84" text-anchor="middle" fill="#38bdf8" font-size="8.2" font-weight="800" class="mono">1. PR &amp; LINT</text>
   <text x="530" y="104" text-anchor="middle" fill="#e2e8f0" font-size="8" class="sans">Git-Flow</text>
   <text x="530" y="118" text-anchor="middle" fill="#e2e8f0" font-size="8" class="sans">TFLint</text>
-  <text x="530" y="138" text-anchor="middle" fill="#64748b" font-size="7.2" class="mono">validate</text>
+  <text x="530" y="138" text-anchor="middle" fill="#7791b0" font-size="7.2" class="mono">validate</text>
 
-  <line x1="572" y1="107" x2="583" y2="107" stroke="#34d399" stroke-width="1.6"/>
+  <line x1="572" y1="107" x2="583" y2="107" stroke="#2dd4bf" stroke-width="1.6"/>
 
-  <rect x="583" y="64" width="84" height="86" rx="8" fill="#0f172a" stroke="#a855f7" stroke-opacity="0.6" stroke-width="1"/>
-  <text x="625" y="84" text-anchor="middle" fill="#c084fc" font-size="8.2" font-weight="800" class="mono">2. SEC SCAN</text>
+  <rect x="583" y="64" width="84" height="86" rx="8" fill="#0d1b30" stroke="#0078d4" stroke-opacity="0.6" stroke-width="1"/>
+  <text x="625" y="84" text-anchor="middle" fill="#7dd3fc" font-size="8.2" font-weight="800" class="mono">2. SEC SCAN</text>
   <text x="625" y="104" text-anchor="middle" fill="#e2e8f0" font-size="8" class="sans">TFSEC</text>
   <text x="625" y="118" text-anchor="middle" fill="#e2e8f0" font-size="8" class="sans">SonarQube</text>
-  <text x="625" y="138" text-anchor="middle" fill="#64748b" font-size="7.2" class="mono">quality gate</text>
+  <text x="625" y="138" text-anchor="middle" fill="#7791b0" font-size="7.2" class="mono">quality gate</text>
 
-  <line x1="667" y1="107" x2="678" y2="107" stroke="#34d399" stroke-width="1.6"/>
+  <line x1="667" y1="107" x2="678" y2="107" stroke="#2dd4bf" stroke-width="1.6"/>
 
-  <rect x="678" y="64" width="84" height="86" rx="8" fill="#0f172a" stroke="#f59e0b" stroke-opacity="0.6" stroke-width="1"/>
-  <text x="720" y="84" text-anchor="middle" fill="#fbbf24" font-size="8.2" font-weight="800" class="mono">3. APPROVE</text>
+  <rect x="678" y="64" width="84" height="86" rx="8" fill="#0d1b30" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1"/>
+  <text x="720" y="84" text-anchor="middle" fill="#7dd3fc" font-size="8.2" font-weight="800" class="mono">3. APPROVE</text>
   <text x="720" y="104" text-anchor="middle" fill="#e2e8f0" font-size="8" class="sans">TF Plan</text>
   <text x="720" y="118" text-anchor="middle" fill="#e2e8f0" font-size="8" class="sans">ITIL Gate</text>
-  <text x="720" y="138" text-anchor="middle" fill="#64748b" font-size="7.2" class="mono">manual check</text>
+  <text x="720" y="138" text-anchor="middle" fill="#7791b0" font-size="7.2" class="mono">manual check</text>
 
-  <line x1="762" y1="107" x2="773" y2="107" stroke="#34d399" stroke-width="1.6"/>
+  <line x1="762" y1="107" x2="773" y2="107" stroke="#2dd4bf" stroke-width="1.6"/>
 
-  <rect x="773" y="64" width="85" height="86" rx="8" fill="#052e2b" stroke="#34d399" stroke-opacity="0.7" stroke-width="1.1"/>
-  <text x="815.5" y="84" text-anchor="middle" fill="#6ee7b7" font-size="8.2" font-weight="800" class="mono">4. DEPLOY</text>
+  <rect x="773" y="64" width="85" height="86" rx="8" fill="#062c38" stroke="#2dd4bf" stroke-opacity="0.7" stroke-width="1.1"/>
+  <text x="815.5" y="84" text-anchor="middle" fill="#5eead4" font-size="8.2" font-weight="800" class="mono">4. DEPLOY</text>
   <text x="815.5" y="104" text-anchor="middle" fill="#f8fafc" font-size="8" class="sans">TF Apply</text>
   <text x="815.5" y="118" text-anchor="middle" fill="#f8fafc" font-size="8" class="sans">AKS / Infra</text>
-  <text x="815.5" y="138" text-anchor="middle" fill="#34d399" font-size="7.2" class="mono">prod ready</text>
+  <text x="815.5" y="138" text-anchor="middle" fill="#2dd4bf" font-size="7.2" class="mono">prod ready</text>
 
-  <rect x="488" y="160" width="370" height="20" rx="6" fill="#0f172a" stroke="#34d399" stroke-opacity="0.4" stroke-width="0.8"/>
-  <text x="673" y="173.5" text-anchor="middle" fill="#6ee7b7" font-size="7.9" font-weight="700" class="mono">Azure DevOps YAML · GitHub Enterprise · Service Connections</text>
+  <rect x="488" y="160" width="370" height="20" rx="6" fill="#0d1b30" stroke="#2dd4bf" stroke-opacity="0.4" stroke-width="0.8"/>
+  <text x="673" y="173.5" text-anchor="middle" fill="#5eead4" font-size="7.9" font-weight="700" class="mono">Azure DevOps YAML · GitHub Enterprise · Service Connections</text>
 </svg>
