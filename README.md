@@ -1,114 +1,104 @@
 <div align="center">
 
 <!-- ======================================================================= -->
-<!-- SECTION 1: ANIMATED HERO WITH CAMERA VIEWFINDER                         -->
+<!-- 1. AZURE CONTROL PLANE HERO CONSOLE                                     -->
 <!-- ======================================================================= -->
-<img src="hero.svg?v=2" width="100%" alt="Tejeswar Verma — Senior Cloud and DevOps Engineer"/>
+<img src="hero.svg?v=3" width="100%" alt="Tejeswar Verma — Senior Cloud and DevOps Engineer"/>
 
 <br/>
 
 <!-- ======================================================================= -->
-<!-- SECTION 2: ABOUT ME + WHAT I BUILD + ENGINEERING PILLARS                -->
+<!-- 2. BENTO DASHBOARD: METRICS, TIMELINE, FOCUS & BENCHMARKS               -->
 <!-- ======================================================================= -->
-<img src="about-life.svg?v=2" width="100%" alt="About Tejeswar Verma and What I Build"/>
+<img src="bento-overview.svg?v=3" width="100%" alt="Career Telemetry, Experience Timeline and Core Domain Benchmarks"/>
 
 <br/>
 
 <!-- ======================================================================= -->
-<!-- SECTION 3: ANIMATED TECH ORBIT & CLOUD ECOSYSTEM                        -->
+<!-- 3. TECHNOLOGY STACK & PLATFORM MATRIX                                   -->
 <!-- ======================================================================= -->
-<img src="stack.svg?v=2" width="100%" alt="Animated Tech Stack Orbit and Cloud Ecosystem"/>
+<img src="tech-matrix.svg?v=3" width="100%" alt="Azure, Kubernetes, IaC, CI/CD and SRE Technology Matrix"/>
 
 <br/>
 
 <!-- ======================================================================= -->
-<!-- SECTION 4: HOLOGRAPHIC DEVELOPER ID BADGE & DASHBOARD                   -->
+<!-- 4. DEVSECOPS & GITOPS DELIVERY PIPELINE                                 -->
 <!-- ======================================================================= -->
-<img src="id-dashboard.svg?v=2" width="100%" alt="Developer ID Badge and Profile Dashboard"/>
+<img src="pipeline.svg?v=3" width="100%" alt="Standard DevSecOps and GitOps Delivery Pipeline"/>
 
 </div>
 
 <br/>
 
 <!-- ======================================================================= -->
-<!-- SECTION 5: ENTERPRISE CLOUD & DEVOPS PROJECTS                           -->
+<!-- 5. FEATURED ARCHITECTURE & BENTO PROJECT GRID                           -->
 <!-- ======================================================================= -->
-<h2>◈ Enterprise Cloud &amp; DevOps Architecture</h2>
+<h2>◈ Architecture &amp; Engineering Showcase</h2>
 
 <div align="center">
 
 <a href="https://github.com/tejeswarverma?tab=repositories">
-  <img src="projects/azure-landing-zone.svg?v=2" width="100%" alt="Project 01: Enterprise Azure Landing Zone"/>
+  <img src="projects/flagship-landing-zone.svg?v=3" width="100%" alt="01: Enterprise Azure Landing Zone"/>
 </a>
 
 <br/>
 
 <a href="https://github.com/tejeswarverma?tab=repositories">
-  <img src="projects/aks-platform-security.svg?v=2" width="100%" alt="Project 02: AKS Platform and Zero-Trust Security"/>
+  <img src="projects/grid-row-1.svg?v=3" width="100%" alt="02: AKS Platform Security and 03: CI/CD DevSecOps Pipelines"/>
 </a>
 
 <br/>
 
 <a href="https://github.com/tejeswarverma?tab=repositories">
-  <img src="projects/cicd-devsecops-pipelines.svg?v=2" width="100%" alt="Project 03: Enterprise CI/CD and DevSecOps"/>
-</a>
-
-<br/>
-
-<a href="https://github.com/tejeswarverma?tab=repositories">
-  <img src="projects/observability-sre-stack.svg?v=2" width="100%" alt="Project 04: Cloud Observability and SRE Stack"/>
-</a>
-
-<br/>
-
-<a href="https://github.com/tejeswarverma?tab=repositories">
-  <img src="projects/governance-dr-automation.svg?v=2" width="100%" alt="Project 05: Azure Governance, Security and DR"/>
+  <img src="projects/grid-row-2.svg?v=3" width="100%" alt="04: Cloud Monitoring SRE Stack and 05: Governance Security DR"/>
 </a>
 
 </div>
 
 <br/>
 
-| Project / Focus Area | Architecture Focus | Key Technologies | Link |
+| Showcase Area | Focus | Core Stack | Link |
 | :--- | :--- | :--- | :--- |
-| **Enterprise Azure Landing Zone** | Management groups, Hub-and-Spoke, RBAC &amp; Azure Policy | Azure, Terraform, Hub-Spoke, AKS, Grafana | [View Repos](https://github.com/tejeswarverma?tab=repositories) |
-| **AKS Platform &amp; Zero-Trust Security** | Ingress, Helm charts, HPA, Pod Security &amp; Network Policy | AKS, Kubernetes, Helm, Docker, RBAC | [View Repos](https://github.com/tejeswarverma?tab=repositories) |
-| **Enterprise CI/CD &amp; DevSecOps** | PR validation, TFLint/TFSEC scans, SonarQube &amp; gates | Azure DevOps YAML, GitHub Actions, Terraform | [View Repos](https://github.com/tejeswarverma?tab=repositories) |
-| **Cloud Observability &amp; SRE Stack** | App Insights APM, OpenTelemetry, SLO/SLI &amp; incident response | Azure Monitor, Prometheus, Grafana, OpenSearch | [View Repos](https://github.com/tejeswarverma?tab=repositories) |
-| **Azure Governance, Security &amp; DR** | Entra ID, PIM, Defender, Sentinel, Backup &amp; Site Recovery | Azure Policy, PIM, Defender, Sentinel, DR | [View Repos](https://github.com/tejeswarverma?tab=repositories) |
+| **Enterprise Azure Landing Zone** | Hub-and-Spoke, Mgmt Groups, Policy &amp; RBAC | Azure, Terraform, AKS, Grafana | [Repos](https://github.com/tejeswarverma?tab=repositories) |
+| **AKS Platform &amp; Security** | Ingress, Helm, HPA, Pod Security &amp; Network Policy | AKS, Kubernetes, Docker, RBAC | [Repos](https://github.com/tejeswarverma?tab=repositories) |
+| **CI/CD &amp; DevSecOps Pipelines** | YAML pipelines, TFLint, TFSEC, SonarQube &amp; gates | Azure DevOps, GitHub Actions | [Repos](https://github.com/tejeswarverma?tab=repositories) |
+| **Cloud Monitoring &amp; SRE** | App Insights, OpenTelemetry, SLO/SLI &amp; RCA | Azure Monitor, Prometheus, Grafana | [Repos](https://github.com/tejeswarverma?tab=repositories) |
+| **Governance, Security &amp; DR** | Entra ID, PIM, Defender, Sentinel &amp; Failover | Azure Policy, Backup, Site Recovery | [Repos](https://github.com/tejeswarverma?tab=repositories) |
 
 <br/>
 
 <!-- ======================================================================= -->
-<!-- SECTION 6: 3D GITHUB CONTRIBUTION CITY                                  -->
+<!-- 6. LIVE 3D CONTRIBUTION CITY (AUTO-UPDATED DAILY)                       -->
 <!-- ======================================================================= -->
 <h2>◈ 3D Contribution City</h2>
 
 <div align="center">
 
-<img src="profile-3d-contrib/profile-night-rainbow.svg?v=2" width="100%" alt="3D Night-View GitHub Contribution City"/>
+<img src="profile-3d-contrib/profile-night-view.svg?v=3" width="100%" alt="Live 3D Night-View GitHub Contribution City"/>
 
 </div>
 
 <br/>
 
 <!-- ======================================================================= -->
-<!-- SECTION 7: CONNECT FOOTER WITH CLICKABLE LINKS                          -->
+<!-- 7. EXECUTIVE CONNECT FOOTER                                             -->
 <!-- ======================================================================= -->
 <div align="center">
 
-<img src="connect.svg?v=2" width="100%" alt="Connect with Tejeswar Verma"/>
+<img src="connect.svg?v=3" width="100%" alt="Connect with Tejeswar Verma"/>
 
 <br/><br/>
 
 <a href="mailto:tejeshwerverma@gmail.com">
-  <img src="assets/btn-gmail.svg?v=2" alt="Email tejeshwerverma@gmail.com"/>
+  <img src="assets/btn-gmail.svg?v=3" alt="Email tejeshwerverma@gmail.com"/>
 </a>
+&nbsp;
 <a href="https://linkedin.com/in/tejeswarverma">
-  <img src="assets/btn-linkedin.svg?v=2" alt="LinkedIn Profile"/>
+  <img src="assets/btn-linkedin.svg?v=3" alt="LinkedIn in/tejeswarverma"/>
 </a>
+&nbsp;
 <a href="https://github.com/tejeswarverma">
-  <img src="assets/btn-github.svg?v=2" alt="GitHub github.com/tejeswarverma"/>
+  <img src="assets/btn-github.svg?v=3" alt="GitHub github.com/tejeswarverma"/>
 </a>
 
 </div>

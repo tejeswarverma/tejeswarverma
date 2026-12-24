@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 184" width="900" height="184" role="img" aria-label="Flagship Project: Enterprise Azure Landing Zone">
+  <defs>
+    <linearGradient id="fgBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1b30"/>
+      <stop offset="100%" stop-color="#07101e"/>
+    </linearGradient>
+    <linearGradient id="fgTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0078d4"/>
+      <stop offset="55%" stop-color="#56c8ff"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="896" height="180" rx="14" fill="url(#fgBg)" stroke="#1e3a5f" stroke-width="1.3"/>
+  <rect x="2" y="2" width="896" height="3" rx="1.5" fill="url(#fgTop)"/>
+
+  <rect x="24" y="20" width="142" height="20" rx="10" fill="#082e4d" stroke="#56c8ff" stroke-opacity="0.55" stroke-width="0.9"/>
+  <text x="95" y="33.2" text-anchor="middle" fill="#7dd3fc" font-size="8.2" font-weight="800" class="mono">01 · RESUME FLAGSHIP</text>
+
+  <text x="24" y="70" fill="#f8fafc" font-size="22" font-weight="800" class="sans">Enterprise Azure Landing Zone</text>
+  <text x="24" y="94" fill="#94a3b8" font-size="10.4" class="sans">Production Hub-and-Spoke Azure architecture built with reusable</text>
+  <text x="24" y="110" fill="#94a3b8" font-size="10.4" class="sans">Terraform modules, Azure DevOps pipelines, RBAC &amp; Grafana.</text>
+
+  <!-- Tech pills -->
+  <rect x="24" y="138" width="58" height="22" rx="6" fill="#0a1626" stroke="#223b5d"/>
+  <text x="53" y="152.3" text-anchor="middle" fill="#e2e8f0" font-size="8.4" font-weight="600" class="mono">Azure</text>
+  <rect x="88" y="138" width="76" height="22" rx="6" fill="#0a1626" stroke="#223b5d"/>
+  <text x="126" y="152.3" text-anchor="middle" fill="#e2e8f0" font-size="8.4" font-weight="600" class="mono">Terraform</text>
+  <rect x="170" y="138" width="78" height="22" rx="6" fill="#0a1626" stroke="#223b5d"/>
+  <text x="209" y="152.3" text-anchor="middle" fill="#e2e8f0" font-size="8.4" font-weight="600" class="mono">Hub-Spoke</text>
+  <rect x="254" y="138" width="48" height="22" rx="6" fill="#0a1626" stroke="#223b5d"/>
+  <text x="278" y="152.3" text-anchor="middle" fill="#e2e8f0" font-size="8.4" font-weight="600" class="mono">AKS</text>
+  <rect x="308" y="138" width="66" height="22" rx="6" fill="#0a1626" stroke="#223b5d"/>
+  <text x="341" y="152.3" text-anchor="middle" fill="#e2e8f0" font-size="8.4" font-weight="600" class="mono">Grafana</text>
+
+  <!-- Right crisp topology blueprint -->
+  <rect x="444" y="18" width="434" height="148" rx="11" fill="#060d18" stroke="#1d324e" stroke-width="1"/>
+  <text x="462" y="36" fill="#56c8ff" font-size="7.8" font-weight="700" letter-spacing="0.8" class="mono">HUB-AND-SPOKE TOPOLOGY</text>
+
+  <rect x="462" y="46" width="398" height="24" rx="6" fill="#0b2847" stroke="#0078d4" stroke-opacity="0.7" stroke-width="0.9"/>
+  <text x="661" y="61" text-anchor="middle" fill="#e0f2fe" font-size="8.5" font-weight="700" class="mono">Management Groups · Azure Policy · Entra ID · RBAC</text>
+
+  <line x1="556" y1="70" x2="556" y2="83" stroke="#56c8ff" stroke-width="1.2"/>
+  <line x1="766" y1="70" x2="766" y2="83" stroke="#0078d4" stroke-width="1.2"/>
+  <line x1="650" y1="108" x2="672" y2="108" stroke="#2dd4bf" stroke-width="1.5" stroke-dasharray="3 2"/>
+
+  <rect x="462" y="83" width="188" height="48" rx="7" fill="#0d1829" stroke="#56c8ff" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="556" y="99" text-anchor="middle" fill="#7dd3fc" font-size="8.2" font-weight="700" class="mono">HUB VNET · 10.0.0.0/16</text>
+  <text x="556" y="117" text-anchor="middle" fill="#cbd5e1" font-size="8" class="sans">Azure Firewall · NAT Gateway</text>
+
+  <rect x="672" y="83" width="188" height="48" rx="7" fill="#0d1829" stroke="#0078d4" stroke-opacity="0.65" stroke-width="1"/>
+  <text x="766" y="99" text-anchor="middle" fill="#60a5fa" font-size="8.2" font-weight="700" class="mono">SPOKE VNET · 10.1.0.0/16</text>
+  <text x="766" y="117" text-anchor="middle" fill="#cbd5e1" font-size="8" class="sans">AppGW · Load Balancer · AKS</text>
+
+  <rect x="462" y="138" width="398" height="19" rx="5" fill="#082722" stroke="#2dd4bf" stroke-opacity="0.45" stroke-width="0.8"/>
+  <text x="661" y="150.8" text-anchor="middle" fill="#5eead4" font-size="7.6" font-weight="700" class="mono">Azure DevOps YAML  ·  Private Link  ·  Azure Monitor &amp; Grafana</text>
+</svg>
