@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 206 40" width="206" height="40" role="img" aria-label="in/tejeswarverma">
   <defs><style>.mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }</style></defs>
-  <rect x="1" y="1" width="204" height="38" rx="9" fill="#0c1727" stroke="#0078d4" stroke-opacity="0.65" stroke-width="1.1"/>
-  <text x="21" y="24.2" text-anchor="middle" fill="#0078d4" font-size="13" font-weight="800" font-family="Segoe UI, Arial, sans-serif">in</text>
+  <rect x="1" y="1" width="204" height="38" rx="9" fill="#0c1727" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.1"/>
+  <text x="21" y="24.2" text-anchor="middle" fill="#38bdf8" font-size="13" font-weight="800" font-family="Segoe UI, Arial, sans-serif">in</text>
   <text x="38" y="23.8" fill="#f1f5f9" font-size="10.8" font-weight="700" class="mono">in/tejeswarverma</text>
 </svg>

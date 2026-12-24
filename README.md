@@ -3,28 +3,28 @@
 <!-- ======================================================================= -->
 <!-- 1. AZURE CONTROL PLANE HERO CONSOLE                                     -->
 <!-- ======================================================================= -->
-<img src="hero.svg?v=3" width="100%" alt="Tejeswar Verma — Senior Cloud and DevOps Engineer"/>
+<img src="hero.svg?v=4" width="100%" alt="Tejeswar Verma — Senior Cloud and DevOps Engineer"/>
 
 <br/>
 
 <!-- ======================================================================= -->
 <!-- 2. BENTO DASHBOARD: METRICS, TIMELINE, FOCUS & BENCHMARKS               -->
 <!-- ======================================================================= -->
-<img src="bento-overview.svg?v=3" width="100%" alt="Career Telemetry, Experience Timeline and Core Domain Benchmarks"/>
+<img src="bento-overview.svg?v=4" width="100%" alt="Career Telemetry, Experience Timeline and Core Domain Benchmarks"/>
 
 <br/>
 
 <!-- ======================================================================= -->
 <!-- 3. TECHNOLOGY STACK & PLATFORM MATRIX                                   -->
 <!-- ======================================================================= -->
-<img src="tech-matrix.svg?v=3" width="100%" alt="Azure, Kubernetes, IaC, CI/CD and SRE Technology Matrix"/>
+<img src="tech-matrix.svg?v=4" width="100%" alt="Azure, Kubernetes, IaC, CI/CD and SRE Technology Matrix"/>
 
 <br/>
 
 <!-- ======================================================================= -->
 <!-- 4. DEVSECOPS & GITOPS DELIVERY PIPELINE                                 -->
 <!-- ======================================================================= -->
-<img src="pipeline.svg?v=3" width="100%" alt="Standard DevSecOps and GitOps Delivery Pipeline"/>
+<img src="pipeline.svg?v=4" width="100%" alt="Standard DevSecOps and GitOps Delivery Pipeline"/>
 
 </div>
 
@@ -38,19 +38,19 @@
 <div align="center">
 
 <a href="https://github.com/tejeswarverma?tab=repositories">
-  <img src="projects/flagship-landing-zone.svg?v=3" width="100%" alt="01: Enterprise Azure Landing Zone"/>
+  <img src="projects/flagship-landing-zone.svg?v=4" width="100%" alt="01: Enterprise Azure Landing Zone"/>
 </a>
 
 <br/>
 
 <a href="https://github.com/tejeswarverma?tab=repositories">
-  <img src="projects/grid-row-1.svg?v=3" width="100%" alt="02: AKS Platform Security and 03: CI/CD DevSecOps Pipelines"/>
+  <img src="projects/grid-row-1.svg?v=4" width="100%" alt="02: AKS Platform Security and 03: CI/CD DevSecOps Pipelines"/>
 </a>
 
 <br/>
 
 <a href="https://github.com/tejeswarverma?tab=repositories">
-  <img src="projects/grid-row-2.svg?v=3" width="100%" alt="04: Cloud Monitoring SRE Stack and 05: Governance Security DR"/>
+  <img src="projects/grid-row-2.svg?v=4" width="100%" alt="04: Cloud Monitoring SRE Stack and 05: Governance Security DR"/>
 </a>
 
 </div>
@@ -74,7 +74,7 @@
 
 <div align="center">
 
-<img src="profile-3d-contrib/profile-night-view.svg?v=3" width="100%" alt="Live 3D Night-View GitHub Contribution City"/>
+<img src="profile-3d-contrib/profile-night-rainbow.svg?v=4" width="100%" alt="Live 3D Night-View GitHub Contribution City"/>
 
 </div>
 
@@ -85,20 +85,20 @@
 <!-- ======================================================================= -->
 <div align="center">
 
-<img src="connect.svg?v=3" width="100%" alt="Connect with Tejeswar Verma"/>
+<img src="connect.svg?v=4" width="100%" alt="Connect with Tejeswar Verma"/>
 
 <br/><br/>
 
 <a href="mailto:tejeshwerverma@gmail.com">
-  <img src="assets/btn-gmail.svg?v=3" alt="Email tejeshwerverma@gmail.com"/>
+  <img src="assets/btn-gmail.svg?v=4" alt="Email tejeshwerverma@gmail.com"/>
 </a>
 &nbsp;
 <a href="https://linkedin.com/in/tejeswarverma">
-  <img src="assets/btn-linkedin.svg?v=3" alt="LinkedIn in/tejeswarverma"/>
+  <img src="assets/btn-linkedin.svg?v=4" alt="LinkedIn in/tejeswarverma"/>
 </a>
 &nbsp;
 <a href="https://github.com/tejeswarverma">
-  <img src="assets/btn-github.svg?v=3" alt="GitHub github.com/tejeswarverma"/>
+  <img src="assets/btn-github.svg?v=4" alt="GitHub github.com/tejeswarverma"/>
 </a>
 
 </div>

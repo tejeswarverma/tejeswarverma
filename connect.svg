@@ -6,9 +6,10 @@
       <stop offset="100%" stop-color="#0b1525"/>
     </linearGradient>
     <linearGradient id="ftLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0078d4" stop-opacity="0.2"/>
-      <stop offset="50%" stop-color="#56c8ff"/>
-      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0.2"/>
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="35%" stop-color="#a78bfa"/>
+      <stop offset="70%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#34d399"/>
     </linearGradient>
     <style>
       .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
@@ -26,6 +27,6 @@
   <text x="26" y="74" fill="#f8fafc" font-size="24" font-weight="800" class="sans">Let&apos;s build resilient cloud systems together.</text>
   <text x="26" y="96" fill="#829ab8" font-size="10.2" class="mono">Tejeswar Verma  ·  Noida, India  ·  Azure · AKS · Terraform · SRE</text>
 
-  <text x="872" y="72" text-anchor="end" fill="#56c8ff" font-size="9" font-weight="700" class="mono">RESPONSE SLA</text>
+  <text x="872" y="72" text-anchor="end" fill="#fbbf24" font-size="9" font-weight="700" class="mono">RESPONSE SLA</text>
   <text x="872" y="92" text-anchor="end" fill="#e2e8f0" font-size="15" font-weight="800" class="mono">&lt; 24 hrs</text>
 </svg>
