@@ -11,6 +11,14 @@
       <stop offset="70%" stop-color="#f472b6"/>
       <stop offset="100%" stop-color="#34d399"/>
     </linearGradient>
+    <radialGradient id="ftGlow" cx="25%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ftGlowR" cx="85%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
     <style>
       .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
       .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
@@ -18,7 +26,9 @@
       .dot { animation: pulse 2s ease-in-out infinite; }
     </style>
   </defs>
-  <rect x="2" y="2" width="896" height="114" rx="14" fill="url(#ftBg)" stroke="#1d324e" stroke-width="1.2"/>
+  <rect x="2" y="2" width="896" height="114" rx="14" fill="url(#ftBg)" stroke="#243b5e" stroke-width="1.2"/>
+  <rect x="2" y="2" width="896" height="114" rx="14" fill="url(#ftGlow)"/>
+  <rect x="2" y="2" width="896" height="114" rx="14" fill="url(#ftGlowR)"/>
   <rect x="2" y="2" width="896" height="2.4" rx="1.2" fill="url(#ftLine)"/>
 
   <circle class="dot" cx="30" cy="36" r="3.6" fill="#22c55e"/>

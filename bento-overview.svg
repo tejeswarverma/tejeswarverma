@@ -30,14 +30,26 @@
       <stop offset="0%" stop-color="#ea580c"/>
       <stop offset="100%" stop-color="#fbbf24"/>
     </linearGradient>
+    <radialGradient id="gCyan" cx="15%" cy="15%" r="70%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gViolet" cx="85%" cy="20%" r="70%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
     <style>
       .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
       .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      @keyframes pingDot { 0%,100% { r: 3.6; opacity: 1; } 50% { r: 7; opacity: 0.2; } }
+      .ping { animation: pingDot 2.2s ease-in-out infinite; }
     </style>
   </defs>
 
   <!-- ==================== TILE 1: TOP-LEFT — IMPACT METRICS + SPARKLINE ==================== -->
-  <rect x="2" y="2" width="366" height="148" rx="14" fill="url(#tileBg)" stroke="#1d324e" stroke-width="1.2"/>
+  <rect x="2" y="2" width="366" height="148" rx="14" fill="url(#tileBg)" stroke="#243b5e" stroke-width="1.2"/>
+  <rect x="2" y="2" width="366" height="148" rx="14" fill="url(#gCyan)"/>
+  <line x1="20" y1="3" x2="350" y2="3" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
   <text x="24" y="26" fill="#7791b0" font-size="8.6" font-weight="700" letter-spacing="0.9" class="mono">CAREER TELEMETRY</text>
 
   <text x="24" y="72" fill="#22d3ee" font-size="40" font-weight="800" class="sans">10+</text>
@@ -51,12 +63,14 @@
   <!-- Subtle Grafana-style sparkline -->
   <path d="M 24 134 L 24 128 L 72 124 L 122 120 L 172 114 L 222 110 L 274 103 L 324 98 L 346 95 L 346 134 Z" fill="url(#sparkArea)"/>
   <path d="M 24 128 L 72 124 L 122 120 L 172 114 L 222 110 L 274 103 L 324 98 L 346 95" fill="none" stroke="url(#sparkStroke)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="346" cy="95" r="3.6" fill="#2dd4bf"/>
+  <circle class="ping" cx="346" cy="95" r="4" fill="#f472b6" opacity="0.45"/>
+  <circle cx="346" cy="95" r="3.8" fill="#f472b6"/>
   <text x="24" y="140" fill="#5c7696" font-size="7.6" class="mono">2015 · RAN Telecom</text>
   <text x="346" y="140" text-anchor="end" fill="#5c7696" font-size="7.6" class="mono">2026 · Cloud Platform</text>
 
   <!-- ==================== TILE 2: BOTTOM-LEFT — CAREER TIMELINE ==================== -->
-  <rect x="2" y="162" width="366" height="152" rx="14" fill="url(#tileBg)" stroke="#1d324e" stroke-width="1.2"/>
+  <rect x="2" y="162" width="366" height="152" rx="14" fill="url(#tileBg)" stroke="#243b5e" stroke-width="1.2"/>
+  <line x1="20" y1="163" x2="350" y2="163" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
   <text x="24" y="186" fill="#7791b0" font-size="8.6" font-weight="700" letter-spacing="0.9" class="mono">EXPERIENCE TIMELINE</text>
   <line x1="33" y1="208" x2="33" y2="288" stroke="#223b5d" stroke-width="1.4"/>
 
@@ -76,7 +90,9 @@
   <text x="49" y="304" fill="#829ab8" font-size="8.8" class="sans">RAN Integration &amp; Support Engineer</text>
 
   <!-- ==================== TILE 3: TOP-RIGHT — EXECUTIVE MANDATE ==================== -->
-  <rect x="380" y="2" width="518" height="148" rx="14" fill="url(#tileBg)" stroke="#1d324e" stroke-width="1.2"/>
+  <rect x="380" y="2" width="518" height="148" rx="14" fill="url(#tileBg)" stroke="#243b5e" stroke-width="1.2"/>
+  <rect x="380" y="2" width="518" height="148" rx="14" fill="url(#gViolet)"/>
+  <line x1="398" y1="3" x2="880" y2="3" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
   <text x="404" y="26" fill="#7791b0" font-size="8.6" font-weight="700" letter-spacing="0.9" class="mono">ABOUT &amp; PLATFORM FOCUS</text>
   <text x="404" y="51" fill="#f8fafc" font-size="17" font-weight="800" class="sans">Engineering resilient, zero-trust cloud foundations</text>
   <text x="404" y="71" fill="#94a3b8" font-size="10.4" class="sans">End-to-end ownership from Terraform Landing Zones &amp; AKS security to CI/CD gates,</text>
@@ -96,7 +112,8 @@
   <text x="823" y="121.5" text-anchor="middle" fill="#fef3c7" font-size="9.4" font-weight="700" class="sans">SRE &amp; DR Ops</text>
 
   <!-- ==================== TILE 4: BOTTOM-RIGHT — SLI PROFICIENCY METERS ==================== -->
-  <rect x="380" y="162" width="518" height="152" rx="14" fill="url(#tileBg)" stroke="#1d324e" stroke-width="1.2"/>
+  <rect x="380" y="162" width="518" height="152" rx="14" fill="url(#tileBg)" stroke="#243b5e" stroke-width="1.2"/>
+  <line x1="398" y1="163" x2="880" y2="163" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
   <text x="404" y="186" fill="#7791b0" font-size="8.6" font-weight="700" letter-spacing="0.9" class="mono">CORE DOMAIN BENCHMARKS</text>
   <text x="876" y="186" text-anchor="end" fill="#5eead4" font-size="8.2" font-weight="700" class="mono">B.TECH ECE · UPTU 2013</text>
 
