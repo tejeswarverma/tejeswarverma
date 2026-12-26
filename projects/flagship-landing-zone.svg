@@ -58,4 +58,5 @@
 
   <rect x="462" y="138" width="398" height="19" rx="5" fill="#082722" stroke="#2dd4bf" stroke-opacity="0.45" stroke-width="0.8"/>
   <text x="661" y="150.8" text-anchor="middle" fill="#5eead4" font-size="7.6" font-weight="700" class="mono">Azure DevOps YAML  ·  Private Link  ·  Azure Monitor &amp; Grafana</text>
+  <circle cx="650" cy="108" r="2.8" fill="#22d3ee"><animate attributeName="cx" values="650;672;650" dur="1.4s" repeatCount="indefinite"/></circle>
 </svg>

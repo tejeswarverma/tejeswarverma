@@ -29,6 +29,8 @@
   <rect x="2" y="2" width="896" height="114" rx="14" fill="url(#ftBg)" stroke="#243b5e" stroke-width="1.2"/>
   <rect x="2" y="2" width="896" height="114" rx="14" fill="url(#ftGlow)"/>
   <rect x="2" y="2" width="896" height="114" rx="14" fill="url(#ftGlowR)"/>
+  <circle cx="740" cy="40" r="2.2" fill="#22d3ee" opacity="0.6"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.8s" repeatCount="indefinite"/></circle>
+  <circle cx="620" cy="86" r="1.9" fill="#a78bfa" opacity="0.6"><animate attributeName="opacity" values="0.8;0.2;0.8" dur="3.4s" repeatCount="indefinite"/></circle>
   <rect x="2" y="2" width="896" height="2.4" rx="1.2" fill="url(#ftLine)"/>
 
   <circle class="dot" cx="30" cy="36" r="3.6" fill="#22c55e"/>

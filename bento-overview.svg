@@ -65,6 +65,10 @@
   <path d="M 24 128 L 72 124 L 122 120 L 172 114 L 222 110 L 274 103 L 324 98 L 346 95" fill="none" stroke="url(#sparkStroke)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
   <circle class="ping" cx="346" cy="95" r="4" fill="#f472b6" opacity="0.45"/>
   <circle cx="346" cy="95" r="3.8" fill="#f472b6"/>
+  <circle r="3" fill="#22d3ee">
+    <animateMotion dur="4.2s" repeatCount="indefinite" path="M 24 128 L 72 124 L 122 120 L 172 114 L 222 110 L 274 103 L 324 98 L 346 95"/>
+    <animate attributeName="fill" values="#22d3ee;#a78bfa;#f472b6" dur="4.2s" repeatCount="indefinite"/>
+  </circle>
   <text x="24" y="140" fill="#5c7696" font-size="7.6" class="mono">2015 · RAN Telecom</text>
   <text x="346" y="140" text-anchor="end" fill="#5c7696" font-size="7.6" class="mono">2026 · Cloud Platform</text>
 
@@ -74,6 +78,7 @@
   <text x="24" y="186" fill="#7791b0" font-size="8.6" font-weight="700" letter-spacing="0.9" class="mono">EXPERIENCE TIMELINE</text>
   <line x1="33" y1="208" x2="33" y2="288" stroke="#223b5d" stroke-width="1.4"/>
 
+  <circle cx="33" cy="210" r="8" fill="#22d3ee" opacity="0.25"><animate attributeName="r" values="4.8;9.5;4.8" dur="2.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.5;0.08;0.5" dur="2.2s" repeatCount="indefinite"/></circle>
   <circle cx="33" cy="210" r="4.8" fill="#22d3ee"/>
   <text x="49" y="213" fill="#f1f5f9" font-size="10.8" font-weight="700" class="sans">Cemtics Solutions Pvt. Ltd.</text>
   <text x="348" y="213" text-anchor="end" fill="#67e8f9" font-size="8.2" font-weight="700" class="mono">2025–2026</text>
@@ -120,21 +125,29 @@
   
       <text x="404" y="214" fill="#cbd5e1" font-size="9.8" font-weight="600" class="sans">Azure Infra &amp; Landing Zone</text>
       <rect x="576" y="206" width="248" height="8" rx="4" fill="#17273f"/>
-      <rect x="576" y="206" width="236" height="8" rx="4" fill="url(#bCyan)"/>
+      <rect x="576" y="206" width="236" height="8" rx="4" fill="url(#bCyan)">
+        <animate attributeName="width" values="18;236;236" keyTimes="0;0.18;1" dur="5.5s" repeatCount="indefinite"/>
+      </rect>
       <text x="866" y="214" text-anchor="end" fill="#7dd3fc" font-size="9.2" font-weight="700" class="mono">95%</text>
   
       <text x="404" y="240" fill="#cbd5e1" font-size="9.8" font-weight="600" class="sans">Azure DevOps &amp; GitHub CI/CD</text>
       <rect x="576" y="232" width="248" height="8" rx="4" fill="#17273f"/>
-      <rect x="576" y="232" width="233" height="8" rx="4" fill="url(#bViolet)"/>
+      <rect x="576" y="232" width="233" height="8" rx="4" fill="url(#bViolet)">
+        <animate attributeName="width" values="18;233;233" keyTimes="0;0.18;1" dur="5.5s" repeatCount="indefinite"/>
+      </rect>
       <text x="866" y="240" text-anchor="end" fill="#7dd3fc" font-size="9.2" font-weight="700" class="mono">94%</text>
   
       <text x="404" y="266" fill="#cbd5e1" font-size="9.8" font-weight="600" class="sans">Terraform IaC &amp; DevSecOps</text>
       <rect x="576" y="258" width="248" height="8" rx="4" fill="#17273f"/>
-      <rect x="576" y="258" width="231" height="8" rx="4" fill="url(#bEmerald)"/>
+      <rect x="576" y="258" width="231" height="8" rx="4" fill="url(#bEmerald)">
+        <animate attributeName="width" values="18;231;231" keyTimes="0;0.18;1" dur="5.5s" repeatCount="indefinite"/>
+      </rect>
       <text x="866" y="266" text-anchor="end" fill="#7dd3fc" font-size="9.2" font-weight="700" class="mono">93%</text>
   
       <text x="404" y="292" fill="#cbd5e1" font-size="9.8" font-weight="600" class="sans">AKS, Docker, Helm &amp; SRE</text>
       <rect x="576" y="284" width="248" height="8" rx="4" fill="#17273f"/>
-      <rect x="576" y="284" width="228" height="8" rx="4" fill="url(#bAmber)"/>
+      <rect x="576" y="284" width="228" height="8" rx="4" fill="url(#bAmber)">
+        <animate attributeName="width" values="18;228;228" keyTimes="0;0.18;1" dur="5.5s" repeatCount="indefinite"/>
+      </rect>
       <text x="866" y="292" text-anchor="end" fill="#7dd3fc" font-size="9.2" font-weight="700" class="mono">92%</text>
 </svg>
