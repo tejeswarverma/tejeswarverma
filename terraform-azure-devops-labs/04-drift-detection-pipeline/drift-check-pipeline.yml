@@ -1,0 +1,48 @@
+# DRIFT — Scheduled Nightly Terraform Drift Detection (Azure DevOps)
+# Exit 0 = No Changes | Exit 1 = Error | Exit 2 = Drift Detected!
+
+trigger: none
+
+schedules:
+  - cron: '0 2 * * *' # Runs daily at 02:00 UTC
+    displayName: 'Nightly Terraform Drift Check'
+    branches:
+      include:
+        - main
+    always: true
+
+pool:
+  vmImage: 'ubuntu-latest'
+
+variables:
+  - group: 'terraform-common-vg'
+
+jobs:
+  - job: DriftCheck
+    displayName: 'Detect Infrastructure Drift'
+    steps:
+      - task: TerraformInstaller@0
+        inputs:
+          terraformVersion: '1.7.0'
+      - script: |
+          cd environments/prod
+          terraform init
+          set +e
+          terraform plan -detailed-exitcode -no-color > drift_plan.txt
+          EXIT_CODE=$?
+          set -e
+
+          echo "Terraform Plan Exit Code: $EXIT_CODE"
+          if [ "$EXIT_CODE" -eq 0 ]; then
+            echo "No drift detected. Infrastructure matches code."
+          elif [ "$EXIT_CODE" -eq 2 ]; then
+            echo "##vso[task.logissue type=warning]DRIFT DETECTED in Production!"
+            cat drift_plan.txt
+            # Optional: curl Slack/Teams webhook here
+            exit 1
+          else
+            echo "##vso[task.logissue type=error]Terraform plan failed!"
+            cat drift_plan.txt
+            exit 1
+          fi
+        displayName: 'Run terraform plan -detailed-exitcode'

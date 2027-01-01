@@ -1,0 +1,79 @@
+# YAML — 3-Stage Terraform Azure DevOps Pipeline
+# Includes Scan (tfsec + tflint) -> Plan (+ Publish tfplan) -> Apply (main only + Manual Approval)
+
+trigger:
+  branches:
+    include:
+      - main
+      - feature/*
+
+pool:
+  vmImage: 'ubuntu-latest'
+
+variables:
+  - group: 'terraform-common-vg'
+
+stages:
+  # Stage 1: Static Security & Linting Scan
+  - stage: Scan
+    displayName: 'Static Security & Linting Scan'
+    jobs:
+      - job: SecurityScan
+        steps:
+          - script: |
+              curl -s https://raw.githubusercontent.com/aquasecurity/tfsec/master/scripts/install_linux.sh | bash
+              tfsec .
+            displayName: 'Run tfsec Security Scan'
+          - script: |
+              curl -s https://raw.githubusercontent.com/terraform-linters/tflint/master/install_linux.sh | bash
+              tflint --init && tflint
+            displayName: 'Run tflint Linter'
+
+  # Stage 2: Terraform Init, Validate & Plan
+  - stage: Plan
+    displayName: 'Terraform Init & Plan'
+    dependsOn: Scan
+    jobs:
+      - job: TerraformPlan
+        steps:
+          - task: TerraformInstaller@0
+            inputs:
+              terraformVersion: '1.7.0'
+          - script: |
+              cd environments/preprod
+              terraform init
+              terraform validate
+              terraform plan -out=tfplan
+            displayName: 'Generate Plan'
+          - task: PublishPipelineArtifact@1
+            inputs:
+              targetPath: 'environments/preprod/tfplan'
+              artifact: 'tfplan-artifact'
+            displayName: 'Publish tfplan Artifact'
+
+  # Stage 3: Manual Approval & Apply (main branch only)
+  - stage: Apply
+    displayName: 'Terraform Apply to Azure'
+    dependsOn: Plan
+    condition: and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/main'))
+    jobs:
+      - deployment: ApplyToAzure
+        environment: 'Preprod-Approval-Environment' # Configure Manual Approval in Azure DevOps Environments
+        strategy:
+          runOnce:
+            deploy:
+              steps:
+                - checkout: self
+                - task: TerraformInstaller@0
+                  inputs:
+                    terraformVersion: '1.7.0'
+                - task: DownloadPipelineArtifact@2
+                  inputs:
+                    artifact: 'tfplan-artifact'
+                    path: 'environments/preprod'
+                  displayName: 'Download tfplan Artifact'
+                - script: |
+                    cd environments/preprod
+                    terraform init
+                    terraform apply -auto-approve tfplan
+                  displayName: 'Terraform Apply'
